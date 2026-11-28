@@ -28,9 +28,9 @@ export const CONFIG = {
     {
       title: "Walima",
       date: "Sunday, 27 December 2026",
-      time: "7:30 PM",
-      venue: "The Pearl Ballroom",
-      address: "5 Harbour Road, Amsterdam",
+      time: "1:00 PM",
+      venue: "Azaan Marquee",
+      address: "Azan Marque , Adda Gambar okara cantt",
       motif: "❦",
     },
   ],
